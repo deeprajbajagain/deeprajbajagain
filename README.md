@@ -3,8 +3,7 @@
 
 # 🌟 Deepraj Bajagain
 
-**Software Developer**  
-**Specializing in Full-Stack Development with Java, JavaScript, and ASP.NET MVC**
+**Java Software Developer | Full-Stack Development | Spring Boot • REST APIs • SQL • React.js**
 
 ---
 
@@ -15,15 +14,15 @@
 ---
 
 ## 💼 Previous Experience
-- **Java Developer Intern**  
+- **Java Developer**  
   *Dhupi EIT Solution*
 
 ---
 
 ## 🌟 About Me
-I am a software developer with firsthand experience in full-stack development, cloud computing, and DevOps practices. My passion lies in designing, building, and deploying scalable applications using technologies such as Java(primary), JavaScript, Python, ASP.NET, and Docker.
+I am a **Java-focused software developer** specializing in building **scalable web applications, REST APIs, and cloud-enabled deployments**. I have hands-on experience in **full-stack development**, including frontend, backend, databases, and deployment.  
 
-I love problem-solving and optimizing processes, and I strive to improve developer productivity through automation. Mentoring peers and sharing knowledge is something I value deeply, and I actively seek opportunities to collaborate in team environments.
+I enjoy solving real-world problems, optimizing processes through automation, and collaborating in team to deliver impactful software.  
 
 ---
 
@@ -34,13 +33,11 @@ I love problem-solving and optimizing processes, and I strive to improve develop
   <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" width="40" height="40"/>
-  <img src="https://img.icons8.com/color/48/000000/c-sharp-logo.png" alt="C#" width="40" height="40"/>
 </p>
 
 ### Frameworks
 <p>
   <img src="https://img.icons8.com/color/48/000000/spring-logo.png" alt="Spring" width="40" height="40"/>
-  <img src="https://img.icons8.com/color/48/000000/visual-studio.png" alt="ASP.NET Core" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/django.png" alt="Django" width="40" height="40"/>
 </p>
 
@@ -67,9 +64,7 @@ I love problem-solving and optimizing processes, and I strive to improve develop
 
 ### Development Tools
 <p>
-  <img src="https://img.icons8.com/color/48/000000/visual-studio.png" alt="Visual Studio" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" alt="VS Code" width="40" height="40"/>
-  <img src="https://img.icons8.com/color/48/000000/eclipse.png" alt="Eclipse" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/intellij-idea.png" alt="IntelliJ IDEA" width="40" height="40"/>
   <img src="https://img.icons8.com/color/48/000000/pycharm.png" alt="PyCharm" width="40" height="40"/>
 </p>
@@ -84,19 +79,22 @@ I love problem-solving and optimizing processes, and I strive to improve develop
 
 ## 📁 Useful Repositories
 <p>
-  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Voice Assistant" width="40" height="40"/> 
-  <strong>Voice Assistant</strong>: A versatile and user-friendly application developed in Python that demonstrates the potential of voice-controlled interfaces for simplifying everyday activities.
+  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Voice Assistant" width="20" height="20"/> 
+  <strong>Voice Assistant:</strong> Python-based voice-controlled application to perform tasks like telling time, opening websites, and playing YouTube videos 
+ <strong>Technologies/Skills:</strong> Python • API Integration • Automation
 </p>
 <p>
-  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Banking System" width="40" height="40"/> 
-  <strong>Banking System</strong>: A Java-based application demonstrating core object-oriented programming principles by managing different types of bank accounts with a user-friendly interface for account creation and transactions.
+  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Banking System" width="20" height="20"/> 
+  <strong>Banking System:</strong> Java application demonstrating OOP principles with account management, deposits, withdrawals, and balance checking 
+ <strong>Technologies/Skills:</strong> Java • Java Swing • OOP • GUI Development • Git  
 </p>
 <p>
-  <img src="https://img.icons8.com/color/48/000000/spring-logo.png" alt="Hotel Management" width="40" height="40"/> 
-  <strong>Hotel Management</strong>: A Spring Boot web application designed to manage various aspects of hotel operations, including guests, rooms, and reservations.
-</p>
+  <img src="https://img.icons8.com/color/48/000000/spring-logo.png" alt="Hotel Management" width="20" height="20"/> 
+  <strong>Hotel Management:</strong> Spring Boot web app for managing guests, rooms, and reservations <br>                        
+  <strong>Technologies/Skills:</strong> Java • Spring Boot • REST APIs • Thymeleaf • SQL 
 <p>
-  <img src="https://img.icons8.com/color/48/000000/spring-logo.png" alt="Hotel Management" width="40" height="40"/> 
-  <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" width="40" height="40"/>
-  <strong>Employee Management System</strong>: A full-stack web application built with Spring Boot and React.js, designed to streamline the management of employee records.    This application empowers users to add, view, update, and delete employee details through a responsive frontend and robust RESTful backend.
+  <img src="https://img.icons8.com/color/48/000000/spring-logo.png" alt="Hotel Management" width="20" height="20"/> 
+  <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" width="20" height="20"/>
+  <strong>Employee Management:</strong> Full-stack application with Spring Boot backend and React.js frontend for managing employee records 
+ <strong>Technologies/Skills:</strong> Java • Spring Boot • React.js • REST APIs • H2 Database
 </p>
