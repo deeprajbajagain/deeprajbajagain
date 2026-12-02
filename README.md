@@ -3,26 +3,20 @@
 
 # 🌟 Deepraj Bajagain
 
-**Java Software Developer | Full-Stack Development | Spring Boot • REST APIs • SQL • React.js**
+**Junior Full-Stack Developer | Java • Spring Boot • React • SQL • Tailwind CSS**
 
 ---
 
 ## 🎓 Current Education
-**Computer Programmer**  
+**Computer Programmer - College Diploma**  
 *Lambton College, Toronto, ON*
 
 ---
 
-## 💼 Previous Experience
-- **Java Developer**  
-  *Dhupi EIT Solution*
-
----
-
 ## 🌟 About Me
-I am a **Java-focused software developer** specializing in building **scalable web applications, REST APIs, and cloud-enabled deployments**. I have hands-on experience in **full-stack development**, including frontend, backend, databases, and deployment.  
+I am a **Full-Stack Software Developer** with a 2-year diploma in **Computer Programming**, skilled in **Java**, **Spring Boot**, **React**, and **SQL**. I specialize in building web applications, RESTful APIs, and relational database solutions from the ground up.
 
-I enjoy solving real-world problems, optimizing processes through automation, and collaborating in team to deliver impactful software.  
+Through my diploma coursework and independent projects, I have developed end-to-end applications handling everything from database schema design and backend API logic to responsive user interfaces with **Tailwind CSS**.
 
 ---
 
